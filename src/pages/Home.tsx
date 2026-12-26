@@ -1,8 +1,8 @@
 function Home() {
   const bio: JSX.Element = (
     <>
-      Hi, my name is <strong>Ahmer Alam</strong> and I'm a recent <strong>Computer Science</strong> graduate from{" "}
-      <strong>King's College London</strong>. Over the past few months, I've been working on leveraging different <strong>Reinforcement Learning</strong> techniques to explore strategy and game balance in the board game Risk, resulting in a recently completed academic paper. Read more about my work below!
+      Hi, I'm <strong>Ahmer Alam</strong>. I'm currently a <strong>Machine Learning Engineer</strong> at <strong>Integrum ESG</strong> and a recent <strong>Computer Science</strong> graduate from{" "}
+      <strong>King's College London</strong>. I get plenty of GPU access in my role, which lets me experiment with Transformer architectures and XGBoost for Natural Language Processing tasks such as sentiment analysis and text classification. Read more about my work below!
     </>
   );
   return (
@@ -37,7 +37,7 @@ function Home() {
         }}
       >
         <img
-          src='./extras/profile_picture.png'
+          src='./extras/profile_picture.jpeg'
           alt='Twitter'
           style={{ width: "100%", maxWidth: "200px", height: "auto", borderRadius: 100 }}
         />

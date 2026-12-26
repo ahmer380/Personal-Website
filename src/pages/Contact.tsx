@@ -4,7 +4,7 @@ import formatText from "../helpers";
 
 function Contact() {
   const [showPopup, setShowPopup] = useState(false);
-  const [sendSucess, setSendSucess] = useState(false);
+  const [sendSuccess, setSendSuccess] = useState(false);
 
   const onSubmit = async (event: any) => {
     event.preventDefault();
@@ -18,9 +18,9 @@ function Contact() {
     setShowPopup(true);
     event.target.reset();
     if (data.success) {
-      setSendSucess(true);
+      setSendSuccess(true);
     } else {
-      setSendSucess(false);
+      setSendSuccess(false);
     }
   };
 
@@ -54,8 +54,8 @@ function Contact() {
       </div>
       {showPopup && (
         <Popup onClose={() => setShowPopup(false)}>
-          <h2>{sendSucess ? "Message Successfully Delivered!" : "Message Unsucessfully Delivered"}</h2>
-          {formatText(sendSucess ? "Thank you! I will try to get back to you as soon as possible." : "Server unavailable. Please try again later.")}
+          <h2>{sendSuccess ? "Message Successfully Delivered!" : "Message Successfully Not Delivered"}</h2>
+          {formatText(sendSuccess ? "Thank you! I will try to get back to you as soon as possible." : "Server unavailable. Please try again later.")}
         </Popup>
       )}
       <div className='contactDetailsContainer'>
@@ -73,7 +73,7 @@ function Contact() {
         </div>
         <div className='contactDetailsRightContainer'>
           <p>View my CV{' '}<a href='#/pdf/cv' target="_blank" rel="noopener noreferrer">here</a></p>
-          <p>Ahmer Alam 2026 © | all rights reserved</p>
+          <p>Ahmer Alam 2027 © | all rights reserved</p>
         </div>
       </div>
     </div>
