@@ -19,7 +19,7 @@ function Home() {
       >
         <div style={{ paddingTop: "20vh", textAlign: "center", color: "white" }}>
           <h1 style={{ marginBottom: 0, color: "#f0f0f0" }}>Ahmer Alam</h1>
-          <h3 style={{ color: "#f0f0f0" }}>Software Engineer</h3>
+          <h3 style={{ color: "#f0f0f0" }}>Machine Learning Engineer</h3>
         </div>
       </div>
       <div
